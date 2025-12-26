@@ -7,3 +7,5 @@ Simple example to test BLE using a RPI Pico W and Micropython.
      >MicroPico: Upload project to pico
 5. Run the file ble_pico.py
 6. You can connect to the bluetooth with your phone using the app "Serial Bluetooth Terminal". Search in devices -> Bluetooth LE the device "PICO_W"
+
+This proyect is based on the original work from: [ScientistaMado](https://github.com/ScientistaMado/Micropython_Raspberry_Pi_Pico_w).
